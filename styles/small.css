@@ -1,0 +1,228 @@
+/* ==========================================
+   Border box: padding and border stay inside
+   every element's width and height
+   ========================================== */
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+/* ==========================================
+   Body
+   ========================================== */
+body {
+  font-family: "Roboto Mono", monospace;
+  color: #2b2340;
+  background-color: #ffffff;
+}
+
+/* ==========================================
+   Header
+   ========================================== */
+header {
+  display: grid;
+  grid-template-columns: 40px 1fr 44px;
+  align-items: end;
+  column-gap: 8px;
+  padding: 10px 0 10px 10px;
+  border-bottom: 1px solid #dddddd;
+}
+
+header img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+header span {
+  color: #2b2340;
+  font-size: 1.4rem;
+  font-weight: 700;
+  padding-bottom: 8px;
+}
+
+/* ==========================================
+   Navigation
+   ========================================== */
+nav {
+  display: none;
+  background-color: #d9e4ff;
+}
+
+nav.show {
+  display: block;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style-type: none;
+}
+
+nav a {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: #2b2340;
+  text-decoration: none;
+  padding: 0.85rem 10px;
+}
+
+nav a:hover {
+  background-color: #b9c9f5;
+}
+
+/* Wayfinding: the current page */
+nav li.active a {
+  background-color: #2b2340;
+  color: #ffffff;
+}
+
+/* ==========================================
+   Hamburger
+   ========================================== */
+.hamburger {
+  background: none;
+  border: none;
+  color: #2b2340;
+  cursor: pointer;
+  font-size: 2rem;
+  font-family: monospace;
+}
+
+.hamburger::before {
+  content: "\2630";
+}
+
+.hamburger.show::before {
+  content: "\00d7";
+}
+
+/* ==========================================
+   Main
+   ========================================== */
+main {
+  margin: 10px;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 1rem 0;
+}
+
+/* ==========================================
+   Hero image and call to action
+   ========================================== */
+.hero {
+  display: block;
+  position: relative;
+  width: 100%;
+}
+
+.hero img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+.hero a {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  max-width: calc(100% - 40px);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2b2340;
+  background-color: #f194b8;
+  text-decoration: none;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 2rem;
+}
+
+.hero a:hover {
+  background-color: #8dd2dd;
+}
+
+/* ==========================================
+   Activity details
+   ========================================== */
+.info h2 {
+  font-size: 1.3rem;
+  margin: 1.5rem 0 0.3rem;
+}
+
+.info p {
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   Video and transcript
+   ========================================== */
+video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+details {
+  margin: 10px 0 20px;
+  padding: 0.6rem 1rem;
+  background-color: #eeeeee;
+  border-radius: 10px;
+}
+
+details summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
+details p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* ==========================================
+   Social media icons
+   ========================================== */
+.social {
+  display: flex;
+  justify-content: center;
+  column-gap: 8px;
+}
+
+.social img {
+  display: block;
+  width: 22px;
+  height: 22px;
+}
+
+.social a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 99px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.social a:hover {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+/* ==========================================
+   Footer
+   ========================================== */
+footer {
+  background-color: #d9e4ff;
+  padding: 1rem 0;
+  text-align: center;
+  font-weight: 300;
+  font-size: 0.75rem;
+}

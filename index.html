@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roller Skating at Classic Skating | Tag Along</title>
+  <meta name="description" content="Join me for my next activity with friends.">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="/1720-tagalong/favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="/1720-tagalong/favicon.svg">
+  <link rel="shortcut icon" href="/1720-tagalong/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="/1720-tagalong/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Tag Along">
+  <link rel="manifest" href="/1720-tagalong/site.webmanifest">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Roller Skating | Tag Along">
+  <meta property="og:description" content="Join me for my next activity with friends.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://michelle0434.github.io/1720-tagalong/">
+  <meta property="og:image" content="https://michelle0434.github.io/1720-tagalong/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tag Along">
+  <meta property="og:logo" content="https://michelle0434.github.io/1720-tagalong/images/logo.svg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Style sheets -->
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/small.css">
+  <link rel="stylesheet" href="styles/larger.css">
+
+  <!-- Scripts -->
+  <script src="scripts/navigation.js" defer></script>
+  <script src="scripts/year.js" defer></script>
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <img src="images/logo.svg" alt="Tag Along logo" width="40" height="40">
+    <span>Tag Along</span>
+    <button id="hamburger" class="hamburger" aria-label="nav link button"></button>
+  </header>
+
+  <!-- Navigation (wayfinding: the active item matches the h1) -->
+  <nav id="navbar">
+    <ul>
+      <li class="active"><a href="index.html">Roller Skating</a></li>
+      <li><a href="#">$5 Tuesday Movie</a></li>
+      <li><a href="#">Craft Night</a></li>
+      <li><a href="#">Pickleball</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main -->
+  <main>
+    <h1>Roller Skating</h1>
+
+    <!-- Hero image with call to action -->
+    <div class="hero">
+      <picture>
+        <source media="(max-width: 610px)" srcset="images/hero-small-610px.webp">
+        <source media="(max-width: 900px)" srcset="images/hero-medium-900px.webp">
+        <img src="images/hero-large-1200px.webp" alt="Skaters on the rink at Classic Skating in Orem" width="1200" height="675">
+      </picture>
+      <a href="#">Ask to Join</a>
+    </div>
+
+    <!-- Details -->
+    <section class="info">
+      <h2>Description</h2>
+      <p>Disco Saturdays are more than older adults being there for their grandchildren's birthdays, when they tell us everything about their lives and how they used to skate but don't anymore. And although they don't, they enjoy watching a younger crowd, especially in this day and age, out and about getting some physical activity in, while just having sooo much fun!</p>
+
+      <h2>Cost</h2>
+      <p>$13 for admission at Classic Skating in Orem, plus $4 if you need to rent skates.</p>
+
+      <h2>When</h2>
+      <p>Saturday night for Disco Saturday (16+ only, 9:00 PM to midnight). We will carpool from my friend's house and leave at 9:30 PM, so we should get there around 9:45 PM.</p>
+
+      <h2>Invitation</h2>
+    </section>
+
+    <!-- Video with subtitles -->
+    <video controls poster="media/poster.webp" width="1280" height="720">
+      <source src="media/invite.mp4" type="video/mp4">
+      <source src="media/invite.webm" type="video/webm">
+      <track default kind="subtitles" srclang="en" label="English" src="media/captions-en.vtt">
+      <track kind="subtitles" srclang="es" label="Español" src="media/captions-es.vtt">
+    </video>
+
+    <!-- Video transcript -->
+    <details>
+      <summary>Video Transcript</summary>
+      <p>Hey, Libby. What are you doing? Hi Michelle! Laying in bed. What about you? I was just wondering if you wanted to... Oh, I'm just here. I just want to go skating. I was wondering if you wanted to go roller skating with me tonight. Yes! It's gonna be at Classic Skating and we're going to go skate for disco night. I'm so down. How much is it? I think it's $13, but if you need rentals, they're $4. So, like 17. Perfect. Do you want to ride with me? Yeah. I think since I live in Provo and you live a little bit closer, can I just go to your house and then you can drive us from there? Yeah, for sure. Just come over and I'll drive us over there. Yay. Okay. What time should I be there? Maybe like 9:30, 9:40. Okay, perfect. Sounds good. Okay, I'm excited. Okay, see you skating!</p>
+    </details>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <section class="social">
+      <a href="https://www.linkedin.com/in/michelle-gtz/" target="_blank"><img src="images/icon-linkedin.svg" alt="LinkedIn" width="16" height="16"></a>
+      <a href="https://github.com/michelle0434" target="_blank"><img src="images/icon-github.svg" alt="GitHub" width="16" height="16"></a>
+      <a href="https://www.instagram.com/ovo.michellee/" target="_blank"><img src="images/icon-instagram.svg" alt="Instagram" width="16" height="16"></a>
+      <a href="https://pin.it/4OEB1KKZY" target="_blank"><img src="images/icon-pinterest.svg" alt="Pinterest" width="16" height="16"></a>
+    </section>
+    <p>&copy; <span id="currentyear"></span> Michelle Gutierrez | Utah Valley University</p>
+  </footer>
+</body>
+
+</html>
